@@ -1,0 +1,11 @@
+ticker,month,mints_usd,burns_usd,net_flow_usd,net_reported_by_source,gross_primary_flow_usd,sep_transfer_volume_usd,gross_primary_flow_to_transfer_volume,source
+BUIDL,2026-09,153334472,709757629,-556423157,yes,863092101,716744988,1.2042,"RWA.xyz asset page, Fund Flows chart, September 2026 (accessed 2026-10-06)"
+BENJI,2026-09,23398329,42066995,-18668666,yes,65465324,208430,314.0878,"RWA.xyz asset page, Fund Flows chart, September 2026 (accessed 2026-10-06)"
+OUSG,2026-09,54835509,69274612,-14439103,yes,124110121,109682045,1.1315,"RWA.xyz asset page, Fund Flows chart, September 2026 (accessed 2026-10-06)"
+USTB,2026-09,239210276,307693642,-68483366,yes,546903918,253948639,2.1536,"RWA.xyz asset page, Fund Flows chart, September 2026 (accessed 2026-10-06)"
+USDY,2026-09,180543467,79688760,100854707,yes,260232227,323054444,0.8055,"RWA.xyz asset page, Fund Flows chart, September 2026 (accessed 2026-10-06)"
+HLSCOPE,2026-09,0,64257,-64257,no (burns only),64257,370611,0.1734,"RWA.xyz asset page, Fund Flows chart, September 2026 (accessed 2026-10-06)"
+STAC,2026-09,0,75035897,-75035897,no (burns only),75035897,75026551,1.0001,"RWA.xyz asset page, Fund Flows chart, September 2026 (accessed 2026-10-06)"
+GLDx,2026-09,5102281,2631034,2471247,yes,7733315,238204074,0.0325,"RWA.xyz asset page, Fund Flows chart, September 2026 (accessed 2026-10-06)"
+XAUT,2026-09,400927360,807797,400119563,yes,401735157,6030112370,0.0666,"RWA.xyz asset page, Fund Flows chart, September 2026 (accessed 2026-10-06)"
+USDC,2026-09,60912970524,60737929238,175041286,yes,121650899762,4743265196090,0.0256,"RWA.xyz asset page, Fund Flows chart, September 2026 (accessed 2026-10-06)"

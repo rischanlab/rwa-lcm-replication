@@ -1,0 +1,98 @@
+MAIN SCORES (USDC outside bounds; log-scaled levels; HHIs on fixed 0-1 scale)
+             L      C      M  composite             category  rank
+BENJI    85.77  66.60  92.65      81.68  U.S. Treasury Funds     1
+STAC     76.62  86.39  75.00      79.34     Corporate Credit     2
+OUSG     73.03  75.36  85.83      78.07  U.S. Treasury Funds     3
+HLSCOPE  73.12  65.37  84.00      74.16     Corporate Credit     4
+USTB     57.49  75.42  87.79      73.57  U.S. Treasury Funds     5
+BUIDL    71.39  68.10  46.13      61.87  U.S. Treasury Funds     6
+XAUT     44.11  28.96  71.55      48.20          Commodities     7
+GLDx      0.00  40.43  99.54      46.66          Commodities     8
+USDY     55.60  28.36  47.38      43.78  U.S. Treasury Funds     9
+
+SPEARMAN RANK CORRELATION OF EACH SPEC WITH MAIN
+  main                             1.000
+  raw_minmax_no_log                0.950
+  hhi_minmax                       0.950
+  percentile_ranks                 0.900
+  usdc_in_bounds                   1.000
+  C_without_holders                0.967
+  simple_minmax                    0.867
+  without_GLDx                     0.952
+  weights_exitability_heavy        0.983
+  weights_concentration_heavy      0.950
+  weights_chain_dependency_heavy   0.917
+
+ROBUSTNESS RANKS
+         main  raw_minmax_no_log  hhi_minmax  percentile_ranks  usdc_in_bounds  C_without_holders  simple_minmax  without_GLDx  weights_exitability_heavy  weights_concentration_heavy  weights_chain_dependency_heavy
+BENJI       1                  2           1                 1               1                  1              2           1.0                          1                            2                               1
+STAC        2                  1           2                 3               2                  3              1           3.0                          2                            1                               3
+OUSG        3                  3           3                 4               3                  2              4           2.0                          3                            3                               2
+HLSCOPE     4                  5           4                 2               4                  5              5           4.0                          4                            5                               5
+USTB        5                  4           5                 5               5                  4              3           5.0                          5                            4                               4
+BUIDL       6                  6           7                 6               6                  6              8           6.0                          6                            6                               7
+XAUT        7                  8           8                 9               7                  7              7           8.0                          7                            8                               8
+GLDx        8                  7           6                 7               8                  8              6           NaN                          9                            7                               6
+USDY        9                  9           9                 8               9                  9              9           7.0                          8                            9                               9
+
+ASSET-SUMMARY INPUTS (30 days to 6 Oct 2026): Spearman with main = 1.000, max composite change = 1.45
+         composite_september  composite_summary  rank_september  rank_summary
+BENJI                  81.68              82.92               1             1
+STAC                   79.34              78.08               2             2
+OUSG                   78.07              77.93               3             3
+HLSCOPE                74.16              74.74               4             4
+USTB                   73.57              72.73               5             5
+BUIDL                  61.87              61.05               6             6
+XAUT                   48.20              47.49               7             7
+GLDx                   46.66              45.20               8             8
+USDY                   43.78              43.88               9             9
+
+LEAVE-ONE-OUT
+         rho_vs_main  max_rank_shift
+BUIDL       1.000000             0.0
+BENJI       0.976190             1.0
+OUSG        1.000000             0.0
+USTB        1.000000             0.0
+USDY        1.000000             0.0
+HLSCOPE     1.000000             0.0
+STAC        1.000000             0.0
+GLDx        0.952381             1.0
+XAUT        1.000000             0.0
+
+PERTURBATION (1000 draws, +/-20%): median Spearman = 1.000, 5th pct = 1.000
+         main_rank  median_rank  p05_rank  p95_rank  share_same_rank
+BENJI            1            1         1         1            1.000
+STAC             2            2         2         2            1.000
+OUSG             3            3         3         3            1.000
+HLSCOPE          4            4         4         4            0.955
+USTB             5            5         5         5            0.955
+BUIDL            6            6         6         6            1.000
+XAUT             7            7         7         7            1.000
+GLDx             8            8         8         8            1.000
+USDY             9            9         9         9            1.000
+
+INPUT CORRELATIONS (Spearman)
+                      turnover  active_ratio  transfer_intensity  avg_transfer_size  holders  avg_value_per_holder  hhi_holders  hhi_active  hhi_volume
+turnover                  1.00          0.88                0.85              -0.28     0.35                 -0.27         0.05        0.35       -0.43
+active_ratio              0.88          1.00                0.83              -0.17     0.22                 -0.13        -0.08        0.17       -0.31
+transfer_intensity        0.85          0.83                1.00              -0.48     0.60                 -0.37        -0.25        0.05       -0.53
+avg_transfer_size        -0.28         -0.17               -0.48               1.00    -0.83                  0.93        -0.17       -0.38        0.06
+holders                   0.35          0.22                0.60              -0.83     1.00                 -0.63        -0.12        0.15       -0.44
+avg_value_per_holder     -0.27         -0.13               -0.37               0.93    -0.63                  1.00        -0.18       -0.38       -0.02
+hhi_holders               0.05         -0.08               -0.25              -0.17    -0.12                 -0.18         1.00        0.93        0.65
+hhi_active                0.35          0.17                0.05              -0.38     0.15                 -0.38         0.93        1.00        0.44
+hhi_volume               -0.43         -0.31               -0.53               0.06    -0.44                 -0.02         0.65        0.44        1.00
+
+DERIVED INPUTS
+                    category  asset_value  turnover  active_ratio  transfer_intensity  avg_transfer_size     holders  avg_value_per_holder  hhi_holders  hhi_active  hhi_volume  n_chains_tvl  primary_flow_share
+ticker                                                                                                                                                                                                           
+BUIDL    U.S. Treasury Funds   2758617571    0.2598        0.3774              1.5283       4.424352e+06       106.0          2.602469e+07       0.3953      0.2763      0.6463             9              1.2042
+BENJI    U.S. Treasury Funds    691893733    0.0003        0.0694              0.0169       1.097000e+04      1124.0          6.155638e+05       0.9561      0.8531      1.0000             8            314.0878
+OUSG     U.S. Treasury Funds    342561218    0.3202        0.2381              0.4643       2.812360e+06        84.0          4.078110e+06       0.7639      0.8200      0.8966             2              1.1315
+USTB     U.S. Treasury Funds    656238886    0.3870        0.4815             19.8426       1.185015e+05       108.0          6.076286e+06       0.7546      0.7581      0.9976             3              2.1536
+USDY     U.S. Treasury Funds   2194125316    0.1472        0.2361              6.2184       2.924840e+03     17762.0          1.235292e+05       0.2544      0.2576      0.6901            11              0.8055
+HLSCOPE     Corporate Credit      4281604    0.0866        0.1250              0.1000       9.265275e+04        40.0          1.070401e+05       0.7300      0.6800      1.0000             4              0.1734
+STAC        Corporate Credit    356023200    0.2107        0.5714              0.5714       1.875664e+07         7.0          5.086046e+07       0.5918      0.5000      1.0000             2              1.0001
+GLDx             Commodities      9819919   24.2572       17.4979            812.1036       3.917170e+01      7488.0          1.311421e+03       0.9548      0.9993      0.9914             4              0.0325
+XAUT             Commodities   2722873282    2.2146        0.7081             35.9490       1.979100e+03     84756.0          3.212602e+04       0.5659      0.6880      0.7430             5              0.0666
+USDC             Stablecoins  73130095451   64.8606        0.3609             18.9656       5.266843e+03  47485541.0          1.540050e+03       0.1405      0.2132      0.4112            21              0.0256
